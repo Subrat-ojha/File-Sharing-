@@ -1,0 +1,16 @@
+com\fileshare\dto\FileUploadResponse.class
+com\fileshare\repository\FileMetadataRepository.class
+com\fileshare\config\OpenAPIConfig.class
+com\fileshare\exception\InvalidFileException.class
+com\fileshare\controller\FileController$FileUploadResponse.class
+com\fileshare\controller\FileController.class
+com\fileshare\exception\GlobalExceptionHandler.class
+com\fileshare\model\FileMetadata.class
+com\fileshare\config\CorsConfig.class
+com\fileshare\exception\FileStorageException.class
+com\fileshare\service\StorageService.class
+com\fileshare\exception\ResourceNotFoundException.class
+com\fileshare\model\FileMetadata$FileMetadataBuilder.class
+com\fileshare\FileSharingApplication.class
+com\fileshare\config\StorageProperties.class
+com\fileshare\entity\FileEntity.class

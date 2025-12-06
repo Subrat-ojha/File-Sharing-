@@ -1,0 +1,33 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+app:
+  storage:
+    location: ${java.io.tmpdir}/file-uploads
+    max-file-size: 10MB
+    allowed-mime-types: 
+      - application/pdf
+      - image/jpeg
+      - image/png
+      - application/msword
+      - application/vnd.openxmlformats-officedocument.wordprocessingml.document
+      - application/vnd.ms-excel
+      - application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    link-expiration-hours: 24
+    cleanup-cron: 0 0 * * * *  # Run every hour
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  mvc:
+    static-path-pattern: /static/**
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
